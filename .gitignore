@@ -1,0 +1,9 @@
+/vendor/
+/composer.phar
+/.env
+/.env.*
+/uploads/
+/public/uploads/
+*.log
+*.sql
+!/database/schema.sql
