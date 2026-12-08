@@ -1,5 +1,7 @@
 # Console & Chill
 
+[Open the booking demo](https://yozienn.github.io/yozienn/console-and-chill/)
+
 Console & Chill is a PHP and MySQL booking system built as an academic project. Customers can browse rooms and check availability, make reservations, and view their bookings. The project also includes administrative screens for room management, booking management, and reporting.
 
 ## Local setup
